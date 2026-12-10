@@ -18,6 +18,16 @@
 
 ---
 
+## Demo
+
+<p align="center">
+  <img src="docs/demo.gif" alt="Typing a GitHub username into DevPulse and the profile, score and stat cards loading" width="880" />
+</p>
+
+Recorded from the [live page](https://ankitavasudev.github.io/DevPulse/): type a
+username, press Analyze, watch the profile, score ring and stat cards fill in.
+Data comes straight from the public GitHub API in the browser — no backend.
+
 ## What it does
 
 Enter any GitHub username and DevPulse fetches that profile, its repositories and its public events, then renders:
